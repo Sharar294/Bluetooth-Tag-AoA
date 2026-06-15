@@ -1,0 +1,4 @@
+/Users/satadsharar/SimplicityStudio/v6_workspace/bt_aoa_soc_asset_tag/cmake_gcc/build/CMakeFiles/slc.dir
+/Users/satadsharar/SimplicityStudio/v6_workspace/bt_aoa_soc_asset_tag/cmake_gcc/build/CMakeFiles/bt_aoa_soc_asset_tag.dir
+/Users/satadsharar/SimplicityStudio/v6_workspace/bt_aoa_soc_asset_tag/cmake_gcc/build/CMakeFiles/edit_cache.dir
+/Users/satadsharar/SimplicityStudio/v6_workspace/bt_aoa_soc_asset_tag/cmake_gcc/build/CMakeFiles/rebuild_cache.dir
